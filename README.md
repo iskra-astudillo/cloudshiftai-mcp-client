@@ -14,13 +14,13 @@ This repository holds small, working examples for the hosted **CloudShiftAI** MC
 
 | Tool | What it does |
 |---|---|
-| `cloudshift_assess` | Takes a list of services with monthly cost and a short description. Returns the migration assessment with cost summary, gap analysis, Terraform draft and runboo |
-| `cloudshift_about` | What CloudShift AI does and what is free Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing is publishe |
-| `cloudshift_pricing` | Where prices live and what costs nothing Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing is publishe |
+| `cloudshift_assess` | Takes a list of services with monthly cost and a short description. |
+| `cloudshift_about` | What CloudShift AI does and what is free. |
+| `cloudshift_pricing` | Where prices live and what costs nothing. |
 | `usage_get` | Usage for the calling key (last 30 days) |
 | `get_company_info` | What this company sells, who it is for, and every agent/API entry point. No account needed. |
 | `list_pricing` | Current plans and prices in USD: plan, interval, amount_usd, currency, what_you_get. No account needed. |
-| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. Where the site supports it the URL is a Stripe-hosted Checkout session (created unpaid; a human  |
+| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. |
 | `search_site` | Find pages on this site by keyword; returns url, title and summary. |
 
 ## Try it
